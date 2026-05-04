@@ -1,0 +1,15 @@
+{
+  "id": "ble-applejuice-essentials",
+  "type": "ble",
+  "name": "AppleJuice Essentials",
+  "version": "1.0",
+  "author": "darkLabz001",
+  "summary": "Common Apple BLE proximity-pairing advertisement payloads.",
+  "files": [
+    {
+      "src": "files/pack.json",
+      "dst": "pack.json",
+      "sha256": "2beb6debb8e4d5301b4fd416fee92eac9acbf96af1dda37f0f3237b46312afe6"
+    }
+  ]
+}

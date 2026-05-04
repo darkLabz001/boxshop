@@ -1,0 +1,15 @@
+{
+  "id": "wireless-google-portal",
+  "type": "wireless",
+  "name": "Google Sign-In Portal",
+  "version": "1.0",
+  "author": "darkLabz001",
+  "summary": "Eviltwin / captive-portal landing page styled after Google Accounts sign-in.",
+  "files": [
+    {
+      "src": "files/index.html",
+      "dst": "index.html",
+      "sha256": "4eae403c33faab4dc8223ac50ccd0fa84e78b2ef62a6d373d221a2a14e42b3f6"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "theme-amber-crt",
+  "type": "themes",
+  "name": "Amber CRT",
+  "version": "1.0",
+  "author": "darkLabz001",
+  "summary": "Phosphor-amber theme reminiscent of an old IBM monitor.",
+  "files": [
+    {
+      "src": "files/theme.json",
+      "dst": "theme.json",
+      "sha256": "95a37485ecd370044b03158786db98fc17f3c972d07d3624b6aa0f77de04c2ef"
+    }
+  ]
+}

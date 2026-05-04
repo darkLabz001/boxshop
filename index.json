@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "updated": "2026-05-04",
+  "payloads": [
+    {
+      "id": "theme-amber-crt",
+      "name": "Amber CRT",
+      "type": "themes",
+      "version": "1.0",
+      "author": "darkLabz001",
+      "trusted": true,
+      "summary": "Phosphor-amber theme reminiscent of an old IBM monitor.",
+      "tags": ["theme", "amber", "crt"],
+      "path": "payloads/theme-amber-crt"
+    },
+    {
+      "id": "ble-applejuice-essentials",
+      "name": "AppleJuice Essentials",
+      "type": "ble",
+      "version": "1.0",
+      "author": "darkLabz001",
+      "trusted": true,
+      "summary": "Common Apple BLE proximity-pairing advertisement payloads.",
+      "tags": ["ble", "spam", "apple"],
+      "path": "payloads/ble-applejuice-essentials"
+    },
+    {
+      "id": "wireless-google-portal",
+      "name": "Google Sign-In Portal",
+      "type": "wireless",
+      "version": "1.0",
+      "author": "darkLabz001",
+      "trusted": true,
+      "summary": "Eviltwin / captive-portal landing page styled after Google Accounts sign-in.",
+      "tags": ["eviltwin", "captive-portal", "google"],
+      "path": "payloads/wireless-google-portal"
+    },
+    {
+      "id": "recon-top500-subdomains",
+      "name": "Top 500 Subdomains",
+      "type": "recon",
+      "version": "1.0",
+      "author": "darkLabz001",
+      "trusted": true,
+      "summary": "Curated wordlist of the 500 most common subdomain prefixes.",
+      "tags": ["recon", "wordlist", "dns"],
+      "path": "payloads/recon-top500-subdomains"
+    }
+  ]
+}

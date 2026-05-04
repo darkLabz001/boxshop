@@ -1,0 +1,15 @@
+{
+  "id": "recon-top500-subdomains",
+  "type": "recon",
+  "name": "Top 500 Subdomains",
+  "version": "1.0",
+  "author": "darkLabz001",
+  "summary": "Curated wordlist of the 500 most common subdomain prefixes for DNS brute-forcing during authorized recon.",
+  "files": [
+    {
+      "src": "files/subdomains.txt",
+      "dst": "subdomains.txt",
+      "sha256": "951d18834d3f24fb027d43c48095dfdbaebb2c1f869255ba88222a07e2e0c02f"
+    }
+  ]
+}

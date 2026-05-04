@@ -1,0 +1,21 @@
+{
+    "name": "Amber CRT",
+    "author": "darkLabz001",
+    "colors": {
+        "BG": "#0A0600",
+        "BG_ALT": "#140A00",
+        "FG": "#FFB000",
+        "FG_DIM": "#7A5400",
+        "ACCENT": "#FFCC33",
+        "ACCENT_DIM": "#5A3F00",
+        "WARN": "#FF8800",
+        "ERR": "#FF3300",
+        "DIVIDER": "#3A2800",
+        "SELECTION": "#FFCC33",
+        "SELECTION_BG": "#3A2800"
+    },
+    "assets": {
+        "background": null,
+        "icons_dir": null
+    }
+}

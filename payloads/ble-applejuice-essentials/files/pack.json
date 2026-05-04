@@ -1,0 +1,24 @@
+{
+    "name": "AppleJuice Essentials",
+    "description": "Common Apple BLE advertisement payloads for proximity-pairing prompt research.",
+    "advertisements": [
+        {
+            "label": "AirPods Pro",
+            "type": "continuity_action",
+            "raw": "1e ff 4c 00 07 19 07 0e 20 75 aa 30 01 00 00 45 12 00 00 00 00 00 00 00 00 00 00 00 00 00",
+            "interval_ms": 200
+        },
+        {
+            "label": "AirPods Max",
+            "type": "continuity_action",
+            "raw": "1e ff 4c 00 07 19 07 0a 20 75 aa 30 01 00 00 45 12 00 00 00 00 00 00 00 00 00 00 00 00 00",
+            "interval_ms": 200
+        },
+        {
+            "label": "Apple TV Pair",
+            "type": "continuity_action",
+            "raw": "1e ff 4c 00 07 19 07 06 20 75 aa 30 01 00 00 45 12 00 00 00 00 00 00 00 00 00 00 00 00 00",
+            "interval_ms": 200
+        }
+    ]
+}
